@@ -1,0 +1,19 @@
+# Unity
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+*.pidb.meta
+*.pdb.meta
+
+# Python
+__pycache__/
+*.pkl
+*.pt
+*.pyc
+
+# VS
+.vs/
